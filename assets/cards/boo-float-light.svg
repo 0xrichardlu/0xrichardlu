@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="590" height="330" viewBox="0 0 590 330" role="img" aria-labelledby="title">
+<title id="title">Boo Float, 1st place at the AIx ORIGIN Summit 2026 Greater Bay Area AI Hackathon (Shenzhen; teams from 30+ universities): an interactive motion toy where a floating character answers physical input with 18 tuned motions. Three.js and WebGL with custom shaders, driven live by a controller over Web Serial; in-browser capture with MediaRecorder.</title>
+<style>
+.sans{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif} .mono{font-family:ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace}
+.t{fill:#1f2328} .m{fill:#59636e} .b{font-weight:700} .sb{font-weight:600}
+.k1{fill:#0969da} .k2{fill:#8250df} .k3{fill:#1a7f37} .k4{fill:#9a6700} .k5{fill:#bf3989}
+@media (prefers-reduced-motion: reduce){*{animation:none!important}}
+
+.bob{animation:bob 3s ease-in-out infinite;transform-box:fill-box;transform-origin:50% 100%}
+@keyframes bob{0%,100%{transform:translateY(0) scale(1,1)}40%{transform:translateY(-14px) scale(.94,1.06)}
+70%{transform:translateY(2px) scale(1.08,.92)}}
+.trail{animation:trail 3s ease-in-out infinite}
+@keyframes trail{0%,100%{opacity:.1}40%{opacity:.7}}
+</style>
+<rect x="0.5" y="0.5" width="589" height="329" rx="12" fill="#ffffff" stroke="#d0d7de"/>
+<rect x="28" y="26" width="218" height="24" rx="12.0" fill="#9a6700" fill-opacity="0.12" stroke="#9a6700" stroke-opacity="0.45"/><text x="137.0" y="42.32" class="mono" font-size="12" text-anchor="middle" fill="#9a6700">1ST PLACE · AIx ORIGIN 2026</text>
+<text x="28" y="92" class="sans t b" font-size="30" text-anchor="start" >Boo Float</text>
+<text x="28" y="126" class="sans m" font-size="14.5" text-anchor="start" >An interactive motion toy: a floating character</text>
+<text x="28" y="149" class="sans m" font-size="14.5" text-anchor="start" >answers physical input with 18 tuned motions —</text>
+<text x="28" y="172" class="sans m" font-size="14.5" text-anchor="start" >float, stretch, comet rush, squish, ripple.</text>
+<text x="28" y="195" class="sans m" font-size="14.5" text-anchor="start" >Greater Bay Area AI Hackathon, Shenzhen ·</text>
+<text x="28" y="218" class="sans m" font-size="14.5" text-anchor="start" >teams from 30+ universities.</text>
+<rect x="28" y="252" width="130" height="24" rx="6" fill="#eef1f4" stroke="#d0d7de"/><text x="93.0" y="268" class="mono" font-size="11.5" text-anchor="middle" fill="#9a6700">Three.js / WebGL</text><rect x="166" y="252" width="117" height="24" rx="6" fill="#eef1f4" stroke="#d0d7de"/><text x="224.5" y="268" class="mono" font-size="11.5" text-anchor="middle" fill="#9a6700">custom shaders</text><rect x="291" y="252" width="89" height="24" rx="6" fill="#eef1f4" stroke="#d0d7de"/><text x="335.5" y="268" class="mono" font-size="11.5" text-anchor="middle" fill="#9a6700">Web Serial</text><rect x="28" y="284" width="110" height="24" rx="6" fill="#eef1f4" stroke="#d0d7de"/><text x="83.0" y="300" class="mono" font-size="11.5" text-anchor="middle" fill="#9a6700">MediaRecorder</text>
+<circle cx="450" cy="190" r="14.666666666666666" fill="#8250df" class="trail" style="animation-delay:0.0s"/>
+<circle cx="428" cy="204" r="10.666666666666666" fill="#8250df" class="trail" style="animation-delay:0.2s"/>
+<circle cx="406" cy="218" r="7.333333333333333" fill="#8250df" class="trail" style="animation-delay:0.4s"/>
+<g class="bob"><path d="M434 190 Q430 110 480 106 Q530 110 526 190 Q510 180 496 192 Q480 180 464 192 Q450 180 434 190 Z" fill="#8250df" fill-opacity=".22" stroke="#8250df" stroke-width="2.5"/><circle cx="465" cy="144" r="5" fill="#1f2328"/><circle cx="495" cy="144" r="5" fill="#1f2328"/></g>
+<ellipse cx="480" cy="228" rx="40" ry="6" fill="#59636e" opacity=".25"/>
+</svg>

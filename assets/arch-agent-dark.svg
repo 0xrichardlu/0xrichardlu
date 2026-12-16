@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" role="img" aria-labelledby="title">
+<title id="title">Architecture of an LLM sourcing agent in six steps: 1 schedule (cron or webhook); 2 collect (search and scrape public profiles); 3 normalize (clean and deduplicate against history); 4 LLM judge (score, tier, structured JSON); 5 route (accept or reject); 6 deliver (Google Sheets, CRM, Slack). A config service supplies search terms, thresholds and model choice. On failure: retry, dead-letter, alert; a failed fetch is never recorded as a rejected lead.</title>
+<style>
+.sans{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif} .mono{font-family:ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace}
+.t{fill:#e6edf3} .m{fill:#8b949e} .b{font-weight:700} .sb{font-weight:600}
+.k1{fill:#58a6ff} .k2{fill:#a371f7} .k3{fill:#3fb950} .k4{fill:#d29922} .k5{fill:#f778ba}
+@media (prefers-reduced-motion: reduce){*{animation:none!important}}
+
+.dash{animation:dash 1.2s linear infinite}
+@keyframes dash{to{stroke-dashoffset:-20}}
+</style>
+<rect x="0.5" y="0.5" width="1199" height="419" rx="12" fill="#0d1117" stroke="#30363d"/>
+<defs><pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="12.0" cy="12.0" r="1.1" fill="#3d444d"/></pattern></defs><rect x="1" y="1" width="1198" height="418" rx="12" fill="url(#grid)" opacity="0.35"/>
+<text x="28" y="40" class="mono m" font-size="13" text-anchor="start" >one run of an LLM sourcing agent</text>
+<rect x="330" y="58" width="540" height="50" rx="10" fill="#161b22" stroke="#d29922" stroke-opacity=".7"/>
+<text x="600.0" y="80" class="sans t sb" font-size="15" text-anchor="middle" >config service</text>
+<text x="600.0" y="99" class="mono m" font-size="12" text-anchor="middle" >search terms · scoring thresholds · model choice</text>
+<path d="M302.4 168 L302.4 130 Q302.4 118 314.4 118 L360 118 L360 108" fill="none" stroke="#d29922" stroke-width="1.5" stroke-dasharray="5 5" class="dash" opacity=".8"/>
+<path d="M699.2 168 L699.2 130 Q699.2 118 687.2 118 L699.2 118 L699.2 108" fill="none" stroke="#d29922" stroke-width="1.5" stroke-dasharray="5 5" class="dash" opacity=".8"/>
+<path d="M897.6 168 L897.6 130 Q897.6 118 885.6 118 L840 118 L840 108" fill="none" stroke="#d29922" stroke-width="1.5" stroke-dasharray="5 5" class="dash" opacity=".8"/>
+<line x1="184.0" y1="210.0" x2="216.4" y2="210.0" stroke="#8b949e" stroke-width="1.5"/><path d="M214.4 205.0 L221.4 210.0 L214.4 215.0" fill="#8b949e"/>
+<line x1="382.4" y1="210.0" x2="414.8" y2="210.0" stroke="#8b949e" stroke-width="1.5"/><path d="M412.8 205.0 L419.8 210.0 L412.8 215.0" fill="#8b949e"/>
+<line x1="580.8" y1="210.0" x2="613.2" y2="210.0" stroke="#8b949e" stroke-width="1.5"/><path d="M611.2 205.0 L618.2 210.0 L611.2 215.0" fill="#8b949e"/>
+<line x1="779.2" y1="210.0" x2="811.6" y2="210.0" stroke="#8b949e" stroke-width="1.5"/><path d="M809.6 205.0 L816.6 210.0 L809.6 215.0" fill="#8b949e"/>
+<line x1="977.6" y1="210.0" x2="1010.0" y2="210.0" stroke="#8b949e" stroke-width="1.5"/><path d="M1008.0 205.0 L1015.0 210.0 L1008.0 215.0" fill="#8b949e"/>
+<rect x="24.0" y="168" width="160" height="84" rx="10" fill="#161b22" stroke="#58a6ff" stroke-width="1.5"/>
+<circle cx="44.0" cy="168" r="11" fill="#58a6ff"/>
+<text x="44.0" y="172" class="mono b" font-size="12" text-anchor="middle" fill="#0d1117">1</text>
+<text x="104.0" y="208" class="sans t sb" font-size="16" text-anchor="middle" >Schedule</text>
+<text x="104.0" y="231" class="mono m" font-size="12" text-anchor="middle" >cron · webhook</text>
+<rect x="222.4" y="168" width="160" height="84" rx="10" fill="#161b22" stroke="#58a6ff" stroke-width="1.5"/>
+<circle cx="242.4" cy="168" r="11" fill="#58a6ff"/>
+<text x="242.4" y="172" class="mono b" font-size="12" text-anchor="middle" fill="#0d1117">2</text>
+<text x="302.4" y="208" class="sans t sb" font-size="16" text-anchor="middle" >Collect</text>
+<text x="302.4" y="231" class="mono m" font-size="12" text-anchor="middle" >search + scrape</text>
+<rect x="420.8" y="168" width="160" height="84" rx="10" fill="#161b22" stroke="#a371f7" stroke-width="1.5"/>
+<circle cx="440.8" cy="168" r="11" fill="#a371f7"/>
+<text x="440.8" y="172" class="mono b" font-size="12" text-anchor="middle" fill="#0d1117">3</text>
+<text x="500.8" y="208" class="sans t sb" font-size="16" text-anchor="middle" >Normalize</text>
+<text x="500.8" y="231" class="mono m" font-size="12" text-anchor="middle" >clean · dedupe</text>
+<rect x="619.2" y="168" width="160" height="84" rx="10" fill="#161b22" stroke="#a371f7" stroke-width="1.5"/>
+<circle cx="639.2" cy="168" r="11" fill="#a371f7"/>
+<text x="639.2" y="172" class="mono b" font-size="12" text-anchor="middle" fill="#0d1117">4</text>
+<text x="699.2" y="208" class="sans t sb" font-size="16" text-anchor="middle" >LLM judge</text>
+<text x="699.2" y="231" class="mono m" font-size="12" text-anchor="middle" >score · tier · JSON</text>
+<rect x="817.6" y="168" width="160" height="84" rx="10" fill="#161b22" stroke="#3fb950" stroke-width="1.5"/>
+<circle cx="837.6" cy="168" r="11" fill="#3fb950"/>
+<text x="837.6" y="172" class="mono b" font-size="12" text-anchor="middle" fill="#0d1117">5</text>
+<text x="897.6" y="208" class="sans t sb" font-size="16" text-anchor="middle" >Route</text>
+<text x="897.6" y="231" class="mono m" font-size="12" text-anchor="middle" >accept / reject</text>
+<rect x="1016.0" y="168" width="160" height="84" rx="10" fill="#161b22" stroke="#3fb950" stroke-width="1.5"/>
+<circle cx="1036.0" cy="168" r="11" fill="#3fb950"/>
+<text x="1036.0" y="172" class="mono b" font-size="12" text-anchor="middle" fill="#0d1117">6</text>
+<text x="1096.0" y="208" class="sans t sb" font-size="16" text-anchor="middle" >Deliver</text>
+<text x="1096.0" y="231" class="mono m" font-size="12" text-anchor="middle" >Sheets · CRM · Slack</text>
+<circle r="5" fill="#58a6ff" opacity=".9"><animateMotion dur="3.5s" begin="0s" repeatCount="indefinite" path="M104.0 210.0 L1096.0 210.0"/></circle>
+<circle r="5" fill="#58a6ff" opacity=".9"><animateMotion dur="3.5s" begin="-1.75s" repeatCount="indefinite" path="M104.0 210.0 L1096.0 210.0"/></circle>
+<rect x="222.4" y="312" width="755.2" height="44" rx="10" fill="none" stroke="#f778ba" stroke-opacity=".7" stroke-dasharray="6 5"/>
+<text x="600.0" y="339" class="mono" font-size="12.5" text-anchor="middle" fill="#f778ba">on failure: retry → dead-letter → alert   (a failed fetch is never recorded as a rejected lead)</text>
+<line x1="302.4" y1="252" x2="302.4" y2="312" stroke="#f778ba" stroke-width="1.2" stroke-dasharray="4 4" opacity=".7"/>
+<line x1="699.2" y1="252" x2="699.2" y2="312" stroke="#f778ba" stroke-width="1.2" stroke-dasharray="4 4" opacity=".7"/>
+<text x="600.0" y="392" class="sans m" font-size="13.5" text-anchor="middle" >models: Claude · ChatGPT · DeepSeek     ·     every LLM answer is parsed and validated as JSON before it is written</text>
+</svg>

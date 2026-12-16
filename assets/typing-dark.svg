@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="64" viewBox="0 0 760 64" role="img" aria-labelledby="title">
+<title id="title">Ticker: building LLM agents that do real work; n8n pipelines · Claude · ChatGPT · DeepSeek; real-time WebGL &amp; hand tracking in the browser; learning RL &amp; robotics, one env at a time.</title>
+<style>
+.sans{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif} .mono{font-family:ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace}
+.t{fill:#e6edf3} .m{fill:#8b949e} .b{font-weight:700} .sb{font-weight:600}
+.k1{fill:#58a6ff} .k2{fill:#a371f7} .k3{fill:#3fb950} .k4{fill:#d29922} .k5{fill:#f778ba}
+@media (prefers-reduced-motion: reduce){*{animation:none!important}}
+</style>
+
+<rect x="0.5" y="0.5" width="759" height="63" rx="10" fill="#161b22" stroke="#30363d"/>
+<clipPath id="c0"><rect x="155.7" y="10" height="44" width="0"><animate attributeName="width" dur="18s" repeatCount="indefinite" keyTimes="0.0;0.1125;0.2125;0.2425;1" values="0;444.6;444.6;0;0"/></rect></clipPath>
+<g clip-path="url(#c0)"><text x="157.7" y="38.8" class="mono t" font-size="19" textLength="444.6" lengthAdjust="spacingAndGlyphs"><tspan fill="#58a6ff">&gt; </tspan>building LLM agents that do real work</text></g>
+<rect y="21.0" width="10" height="22" fill="#58a6ff" opacity="0"><animate attributeName="x" dur="18s" repeatCount="indefinite" keyTimes="0.0;0.1125;0.2125;0.2425;1" values="157.7;602.3;602.3;157.7;157.7"/><animate attributeName="opacity" dur="18s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.25;1" values="1;0;0"/></rect>
+<clipPath id="c1"><rect x="121.5" y="10" height="44" width="0"><animate attributeName="width" dur="18s" repeatCount="indefinite" keyTimes="0;0.25;0.3625;0.4625;0.4925;1" values="0;0;513.0;513.0;0;0"/></rect></clipPath>
+<g clip-path="url(#c1)"><text x="123.5" y="38.8" class="mono t" font-size="19" textLength="513.0" lengthAdjust="spacingAndGlyphs"><tspan fill="#a371f7">&gt; </tspan>n8n pipelines · Claude · ChatGPT · DeepSeek</text></g>
+<rect y="21.0" width="10" height="22" fill="#a371f7" opacity="0"><animate attributeName="x" dur="18s" repeatCount="indefinite" keyTimes="0;0.25;0.3625;0.4625;0.4925;1" values="123.5;123.5;636.5;636.5;123.5;123.5"/><animate attributeName="opacity" dur="18s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.25;0.5;1" values="0;1;0;0"/></rect>
+<clipPath id="c2"><rect x="104.4" y="10" height="44" width="0"><animate attributeName="width" dur="18s" repeatCount="indefinite" keyTimes="0;0.5;0.6125;0.7125;0.7425;1" values="0;0;547.2;547.2;0;0"/></rect></clipPath>
+<g clip-path="url(#c2)"><text x="106.4" y="38.8" class="mono t" font-size="19" textLength="547.2" lengthAdjust="spacingAndGlyphs"><tspan fill="#3fb950">&gt; </tspan>real-time WebGL &amp; hand tracking in the browser</text></g>
+<rect y="21.0" width="10" height="22" fill="#3fb950" opacity="0"><animate attributeName="x" dur="18s" repeatCount="indefinite" keyTimes="0;0.5;0.6125;0.7125;0.7425;1" values="106.39999999999998;106.39999999999998;653.6;653.6;106.39999999999998;106.39999999999998"/><animate attributeName="opacity" dur="18s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.5;0.75;1" values="0;1;0;0"/></rect>
+<clipPath id="c3"><rect x="132.9" y="10" height="44" width="0"><animate attributeName="width" dur="18s" repeatCount="indefinite" keyTimes="0;0.75;0.8625;0.9625;0.9925;1" values="0;0;490.2;490.2;0;0"/></rect></clipPath>
+<g clip-path="url(#c3)"><text x="134.9" y="38.8" class="mono t" font-size="19" textLength="490.2" lengthAdjust="spacingAndGlyphs"><tspan fill="#d29922">&gt; </tspan>learning RL &amp; robotics, one env at a time</text></g>
+<rect y="21.0" width="10" height="22" fill="#d29922" opacity="0"><animate attributeName="x" dur="18s" repeatCount="indefinite" keyTimes="0;0.75;0.8625;0.9625;0.9925;1" values="134.9;134.9;625.1;625.1;134.9;134.9"/><animate attributeName="opacity" dur="18s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.75;1" values="0;1;0"/></rect>
+</svg>

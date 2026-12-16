@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="486" viewBox="0 0 1200 486" role="img" aria-labelledby="title">
+<title id="title">Model card for Richard Lu in an editor window: based in Bonn, studies Technoinformatik at HS Koblenz (2023 to 2027). Builds LLM agents and n8n pipelines (40 to 130 nodes, in production), real-time WebGL and hand tracking, hardware-driven visuals over Web Serial. Models: Claude, ChatGPT, DeepSeek. Stack: Python, TypeScript, JavaScript, React, Solidity. Exploring LLM evals, RL, legged robots. Award: AIx ORIGIN Summit 2026, 1st place. Now: building gesture-lab, shipping LLM agents, reading RL and locomotion, evaluating LLMs, writing fact-checked research notes.</title>
+<style>
+.sans{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif} .mono{font-family:ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace}
+.t{fill:#e6edf3} .m{fill:#8b949e} .b{font-weight:700} .sb{font-weight:600}
+.k1{fill:#58a6ff} .k2{fill:#a371f7} .k3{fill:#3fb950} .k4{fill:#d29922} .k5{fill:#f778ba}
+@media (prefers-reduced-motion: reduce){*{animation:none!important}}
+
+.ln{animation:show .35s ease-out both}
+@keyframes show{from{opacity:0;transform:translateX(-6px)}to{opacity:1;transform:none}}
+.cur{animation:blink 1.1s steps(2,start) infinite}
+@keyframes blink{to{visibility:hidden}}
+.pulse{animation:pulse 2.4s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+@keyframes pulse{0%,100%{opacity:.35;transform:scale(1)}50%{opacity:1;transform:scale(1.25)}}
+</style>
+<rect x="0.5" y="0.5" width="1199" height="485" rx="12" fill="#0d1117" stroke="#30363d"/>
+<rect x="1" y="1" width="1198" height="40" rx="12" fill="#161b22"/>
+<rect x="1" y="28" width="1198" height="14" fill="#161b22"/>
+<line x1="1" y1="41.5" x2="1199" y2="41.5" stroke="#30363d"/>
+<circle cx="26" cy="21" r="6" fill="#ff5f57"/>
+<circle cx="46" cy="21" r="6" fill="#febc2e"/>
+<circle cx="66" cy="21" r="6" fill="#28c840"/>
+<text x="600.0" y="26" class="mono m" font-size="13" text-anchor="middle" >richard@bonn: ~/profile — agent.yaml</text>
+<g class="ln" style="animation-delay:0.15s"><text x="34" y="74" class="mono m" font-size="13" text-anchor="end" opacity=".6">1</text><text x="52" y="74" class="mono" font-size="15" xml:space="preserve"><tspan class="m"># agent.yaml — a model card for a person</tspan></text></g>
+<g class="ln" style="animation-delay:0.26s"><text x="34" y="101" class="mono m" font-size="13" text-anchor="end" opacity=".6">2</text><text x="52" y="101" class="mono" font-size="15" xml:space="preserve"><tspan class="k1">name</tspan><tspan class="m">: </tspan><tspan class="t">Richard Lu</tspan><tspan class="m">  # Xinbin Lu</tspan></text></g>
+<g class="ln" style="animation-delay:0.37s"><text x="34" y="128" class="mono m" font-size="13" text-anchor="end" opacity=".6">3</text><text x="52" y="128" class="mono" font-size="15" xml:space="preserve"><tspan class="k1">base</tspan><tspan class="m">: </tspan><tspan class="t">Bonn, Germany</tspan></text></g>
+<g class="ln" style="animation-delay:0.48s"><text x="34" y="155" class="mono m" font-size="13" text-anchor="end" opacity=".6">4</text><text x="52" y="155" class="mono" font-size="15" xml:space="preserve"><tspan class="k1">study</tspan><tspan class="m">: </tspan><tspan class="t">Technoinformatik @ HS Koblenz</tspan><tspan class="m">  # 2023 – 2027</tspan></text></g>
+<g class="ln" style="animation-delay:0.59s"><text x="34" y="182" class="mono m" font-size="13" text-anchor="end" opacity=".6">5</text><text x="52" y="182" class="mono" font-size="15" xml:space="preserve"><tspan class="k1">builds</tspan><tspan class="m">:</tspan></text></g>
+<g class="ln" style="animation-delay:0.70s"><text x="34" y="209" class="mono m" font-size="13" text-anchor="end" opacity=".6">6</text><text x="52" y="209" class="mono" font-size="15" xml:space="preserve"><tspan class="k2">  - </tspan><tspan class="t">LLM agents &amp; n8n pipelines</tspan><tspan class="m">  # 40–130 nodes, in production</tspan></text></g>
+<g class="ln" style="animation-delay:0.81s"><text x="34" y="236" class="mono m" font-size="13" text-anchor="end" opacity=".6">7</text><text x="52" y="236" class="mono" font-size="15" xml:space="preserve"><tspan class="k2">  - </tspan><tspan class="t">real-time WebGL &amp; hand tracking</tspan><tspan class="m">  # Three.js, GLSL, MediaPipe</tspan></text></g>
+<g class="ln" style="animation-delay:0.92s"><text x="34" y="263" class="mono m" font-size="13" text-anchor="end" opacity=".6">8</text><text x="52" y="263" class="mono" font-size="15" xml:space="preserve"><tspan class="k2">  - </tspan><tspan class="t">hardware-driven visuals</tspan><tspan class="m">  # Web Serial → render loop</tspan></text></g>
+<g class="ln" style="animation-delay:1.03s"><text x="34" y="290" class="mono m" font-size="13" text-anchor="end" opacity=".6">9</text><text x="52" y="290" class="mono" font-size="15" xml:space="preserve"><tspan class="k1">models</tspan><tspan class="m">: </tspan><tspan class="m">[</tspan><tspan class="t">Claude, ChatGPT, DeepSeek</tspan><tspan class="m">]</tspan></text></g>
+<g class="ln" style="animation-delay:1.14s"><text x="34" y="317" class="mono m" font-size="13" text-anchor="end" opacity=".6">10</text><text x="52" y="317" class="mono" font-size="15" xml:space="preserve"><tspan class="k1">stack</tspan><tspan class="m">: </tspan><tspan class="m">[</tspan><tspan class="t">Python, TypeScript, JavaScript, React, Solidity</tspan><tspan class="m">]</tspan></text></g>
+<g class="ln" style="animation-delay:1.25s"><text x="34" y="344" class="mono m" font-size="13" text-anchor="end" opacity=".6">11</text><text x="52" y="344" class="mono" font-size="15" xml:space="preserve"><tspan class="k1">exploring</tspan><tspan class="m">: </tspan><tspan class="m">[</tspan><tspan class="t">LLM evals, RL, legged robots</tspan><tspan class="m">]</tspan></text></g>
+<g class="ln" style="animation-delay:1.36s"><text x="34" y="371" class="mono m" font-size="13" text-anchor="end" opacity=".6">12</text><text x="52" y="371" class="mono" font-size="15" xml:space="preserve"><tspan class="k1">awards</tspan><tspan class="m">: </tspan><tspan class="m">[</tspan><tspan class="k4">AIx ORIGIN Summit 2026 — 1st place</tspan><tspan class="m">]</tspan></text></g>
+<g class="ln" style="animation-delay:1.47s"><text x="34" y="398" class="mono m" font-size="13" text-anchor="end" opacity=".6">13</text><text x="52" y="398" class="mono" font-size="15" xml:space="preserve"><tspan class="k1">motto</tspan><tspan class="m">: </tspan><tspan class="k3">&quot;let us become better.&quot;</tspan></text></g>
+<g class="ln" style="animation-delay:1.58s"><text x="34" y="425" class="mono m" font-size="13" text-anchor="end" opacity=".6">14</text><text x="52" y="425" class="mono" font-size="15" xml:space="preserve"><tspan class="k1">status</tspan><tspan class="m">: </tspan><tspan class="k3">online</tspan></text></g>
+<rect x="184" y="411" width="9" height="18" fill="#3fb950" class="cur"/>
+<rect x="760" y="64" width="410" height="398" rx="10" fill="#161b22" stroke="#30363d"/>
+<text x="780" y="96" class="mono t sb" font-size="14" text-anchor="start" >now.log</text>
+<circle cx="1142" cy="91" r="5" fill="#3fb950" class="pulse"/>
+<g class="ln" style="animation-delay:1.20s"><rect x="780" y="122" width="58" height="22" rx="5" fill="#58a6ff" fill-opacity=".14"/><text x="809" y="137" class="mono b" font-size="11" text-anchor="middle" fill="#58a6ff">BUILD</text><text x="852" y="138" class="sans t sb" font-size="15" text-anchor="start" >gesture-lab</text><text x="852" y="160" class="sans m" font-size="13" text-anchor="start" >hand-driven light &amp; water demos</text></g>
+<g class="ln" style="animation-delay:1.38s"><rect x="780" y="184" width="58" height="22" rx="5" fill="#a371f7" fill-opacity=".14"/><text x="809" y="199" class="mono b" font-size="11" text-anchor="middle" fill="#a371f7">SHIP</text><text x="852" y="200" class="sans t sb" font-size="15" text-anchor="start" >LLM agents</text><text x="852" y="222" class="sans m" font-size="13" text-anchor="start" >sourcing, scoring, risk alerts</text></g>
+<g class="ln" style="animation-delay:1.56s"><rect x="780" y="246" width="58" height="22" rx="5" fill="#3fb950" fill-opacity=".14"/><text x="809" y="261" class="mono b" font-size="11" text-anchor="middle" fill="#3fb950">READ</text><text x="852" y="262" class="sans t sb" font-size="15" text-anchor="start" >RL &amp; locomotion</text><text x="852" y="284" class="sans m" font-size="13" text-anchor="start" >Gymnasium, tianshou, rsl_rl</text></g>
+<g class="ln" style="animation-delay:1.74s"><rect x="780" y="308" width="58" height="22" rx="5" fill="#d29922" fill-opacity=".14"/><text x="809" y="323" class="mono b" font-size="11" text-anchor="middle" fill="#d29922">EVAL</text><text x="852" y="324" class="sans t sb" font-size="15" text-anchor="start" >LLM evaluation</text><text x="852" y="346" class="sans m" font-size="13" text-anchor="start" >lm-eval-harness, lighteval</text></g>
+<g class="ln" style="animation-delay:1.92s"><rect x="780" y="370" width="58" height="22" rx="5" fill="#f778ba" fill-opacity=".14"/><text x="809" y="385" class="mono b" font-size="11" text-anchor="middle" fill="#f778ba">WRITE</text><text x="852" y="386" class="sans t sb" font-size="15" text-anchor="start" >frontier notes</text><text x="852" y="408" class="sans m" font-size="13" text-anchor="start" >fact-checked research repos</text></g>
+</svg>

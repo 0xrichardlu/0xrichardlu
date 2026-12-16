@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="250" viewBox="0 0 1200 250" role="img" aria-labelledby="title">
+<title id="title">Focus areas. LLM agents and automation: n8n pipelines of 40 to 130 nodes, LLM scoring, tiering and JSON extraction, deduplication, retries, config-driven runs. Real-time interaction: Three.js and WebGL with custom GLSL, MediaPipe hand and body tracking, Web Serial hardware input. RL and robotics: Gymnasium and tianshou experiments, legged-robot training with rsl_rl, kinematics in PyTorch.</title>
+<style>
+.sans{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif} .mono{font-family:ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace}
+.t{fill:#1f2328} .m{fill:#59636e} .b{font-weight:700} .sb{font-weight:600}
+.k1{fill:#0969da} .k2{fill:#8250df} .k3{fill:#1a7f37} .k4{fill:#9a6700} .k5{fill:#bf3989}
+@media (prefers-reduced-motion: reduce){*{animation:none!important}}
+
+.spin{animation:spin 2.4s ease-in-out infinite alternate;transform-box:view-box}
+@keyframes spin{from{transform:rotate(-18deg)}to{transform:rotate(22deg)}}
+.knee{animation:knee 1.2s ease-in-out infinite alternate;transform-box:view-box}
+@keyframes knee{from{transform:rotate(10deg)}to{transform:rotate(55deg)}}
+.wave{animation:wave 2.8s ease-in-out infinite;transform-box:fill-box;transform-origin:50% 100%}
+@keyframes wave{0%,100%{transform:rotate(-6deg)}50%{transform:rotate(6deg)}}
+</style>
+
+<rect x="0.5" y="0.5" width="391" height="249" rx="12" fill="#ffffff" stroke="#d0d7de"/>
+<rect x="0.5" y="0.5" width="391" height="4" rx="2" fill="#0969da"/>
+<circle cx="52" cy="64" r="30" fill="#0969da" fill-opacity=".1" stroke="#0969da" stroke-opacity=".35"/>
+<g stroke="#0969da" stroke-width="2"><line x1="38" y1="54" x2="66" y2="54"/><line x1="66" y1="54" x2="52" y2="78"/><line x1="52" y1="78" x2="38" y2="54"/></g>
+<circle cx="38" cy="54" r="5" fill="#ffffff" stroke="#0969da" stroke-width="2"/><circle cx="66" cy="54" r="5" fill="#ffffff" stroke="#0969da" stroke-width="2"/><circle cx="52" cy="78" r="5" fill="#ffffff" stroke="#0969da" stroke-width="2"/>
+<circle r="3" fill="#0969da"><animateMotion dur="2.4s" repeatCount="indefinite" path="M38 54 L66 54 L52 78 Z"/></circle>
+<text x="98" y="58" class="sans t b" font-size="19" text-anchor="start" >LLM agents &amp; automation</text>
+<text x="98" y="80" class="mono" font-size="12" text-anchor="start" fill="#0969da">agents</text>
+<circle cx="32" cy="133" r="3" fill="#0969da"/>
+<text x="46" y="138" class="sans m" font-size="14.5" text-anchor="start" >n8n pipelines of 40–130 nodes</text>
+<circle cx="32" cy="165" r="3" fill="#0969da"/>
+<text x="46" y="170" class="sans m" font-size="14.5" text-anchor="start" >LLM scoring, tiering, JSON extraction</text>
+<circle cx="32" cy="197" r="3" fill="#0969da"/>
+<text x="46" y="202" class="sans m" font-size="14.5" text-anchor="start" >dedupe, retries, config-driven</text>
+<rect x="404.5" y="0.5" width="391" height="249" rx="12" fill="#ffffff" stroke="#d0d7de"/>
+<rect x="404.5" y="0.5" width="391" height="4" rx="2" fill="#8250df"/>
+<circle cx="456" cy="64" r="30" fill="#8250df" fill-opacity=".1" stroke="#8250df" stroke-opacity=".35"/>
+<g class="wave"><g stroke="#8250df" stroke-width="1.6" stroke-linecap="round" opacity="0.8"><line x1="460.2" y1="85.8" x2="452.6" y2="80.8"/><line x1="452.6" y1="80.8" x2="447.2" y2="75.3"/><line x1="447.2" y1="75.3" x2="443.4" y2="69.9"/><line x1="443.4" y1="69.9" x2="440.5" y2="65.3"/><line x1="460.2" y1="85.8" x2="453.5" y2="65.7"/><line x1="453.5" y1="65.7" x2="452.6" y2="56.4"/><line x1="452.6" y1="56.4" x2="452.2" y2="50.6"/><line x1="452.2" y1="50.6" x2="451.8" y2="45.5"/><line x1="453.5" y1="65.7" x2="459.4" y2="64.8"/><line x1="459.4" y1="64.8" x2="459.4" y2="54.3"/><line x1="459.4" y1="54.3" x2="459.4" y2="48.0"/><line x1="459.4" y1="48.0" x2="459.4" y2="42.6"/><line x1="459.4" y1="64.8" x2="465.2" y2="66.1"/><line x1="465.2" y1="66.1" x2="466.1" y2="56.9"/><line x1="466.1" y1="56.9" x2="466.5" y2="51.4"/><line x1="466.5" y1="51.4" x2="466.9" y2="46.8"/><line x1="465.2" y1="66.1" x2="470.3" y2="69.0"/><line x1="460.2" y1="85.8" x2="470.3" y2="69.0"/><line x1="470.3" y1="69.0" x2="472.4" y2="61.9"/><line x1="472.4" y1="61.9" x2="473.6" y2="57.3"/><line x1="473.6" y1="57.3" x2="474.9" y2="53.1"/></g><g fill="#8250df"><circle cx="460.2" cy="85.8" r="1.6"/><circle cx="452.6" cy="80.8" r="1.6"/><circle cx="447.2" cy="75.3" r="1.6"/><circle cx="443.4" cy="69.9" r="1.6"/><circle cx="440.5" cy="65.3" r="2.2"/><circle cx="453.5" cy="65.7" r="1.6"/><circle cx="452.6" cy="56.4" r="1.6"/><circle cx="452.2" cy="50.6" r="1.6"/><circle cx="451.8" cy="45.5" r="2.2"/><circle cx="459.4" cy="64.8" r="1.6"/><circle cx="459.4" cy="54.3" r="1.6"/><circle cx="459.4" cy="48.0" r="1.6"/><circle cx="459.4" cy="42.6" r="2.2"/><circle cx="465.2" cy="66.1" r="1.6"/><circle cx="466.1" cy="56.9" r="1.6"/><circle cx="466.5" cy="51.4" r="1.6"/><circle cx="466.9" cy="46.8" r="2.2"/><circle cx="470.3" cy="69.0" r="1.6"/><circle cx="472.4" cy="61.9" r="1.6"/><circle cx="473.6" cy="57.3" r="1.6"/><circle cx="474.9" cy="53.1" r="2.2"/></g></g>
+<text x="502" y="58" class="sans t b" font-size="19" text-anchor="start" >Real-time interaction</text>
+<text x="502" y="80" class="mono" font-size="12" text-anchor="start" fill="#8250df">interaction</text>
+<circle cx="436" cy="133" r="3" fill="#8250df"/>
+<text x="450" y="138" class="sans m" font-size="14.5" text-anchor="start" >Three.js / WebGL + custom GLSL</text>
+<circle cx="436" cy="165" r="3" fill="#8250df"/>
+<text x="450" y="170" class="sans m" font-size="14.5" text-anchor="start" >MediaPipe hand &amp; body tracking</text>
+<circle cx="436" cy="197" r="3" fill="#8250df"/>
+<text x="450" y="202" class="sans m" font-size="14.5" text-anchor="start" >Web Serial: hardware drives the scene</text>
+<rect x="808.5" y="0.5" width="391" height="249" rx="12" fill="#ffffff" stroke="#d0d7de"/>
+<rect x="808.5" y="0.5" width="391" height="4" rx="2" fill="#1a7f37"/>
+<circle cx="860" cy="64" r="30" fill="#1a7f37" fill-opacity=".1" stroke="#1a7f37" stroke-opacity=".35"/>
+<g class="spin" style="transform-origin:860px 48px"><line x1="860" y1="48" x2="860" y2="66" stroke="#1a7f37" stroke-width="4" stroke-linecap="round"/><g class="knee" style="transform-origin:860px 66px"><line x1="860" y1="66" x2="860" y2="82" stroke="#1a7f37" stroke-width="4" stroke-linecap="round"/><circle cx="860" cy="82" r="3.5" fill="#1a7f37"/></g><circle cx="860" cy="66" r="3.5" fill="#ffffff" stroke="#1a7f37" stroke-width="2"/></g><circle cx="860" cy="48" r="5" fill="#1a7f37"/>
+<text x="906" y="58" class="sans t b" font-size="19" text-anchor="start" >RL &amp; robotics</text>
+<text x="906" y="80" class="mono" font-size="12" text-anchor="start" fill="#1a7f37">robotics</text>
+<circle cx="840" cy="133" r="3" fill="#1a7f37"/>
+<text x="854" y="138" class="sans m" font-size="14.5" text-anchor="start" >Gymnasium &amp; tianshou experiments</text>
+<circle cx="840" cy="165" r="3" fill="#1a7f37"/>
+<text x="854" y="170" class="sans m" font-size="14.5" text-anchor="start" >legged-robot training with rsl_rl</text>
+<circle cx="840" cy="197" r="3" fill="#1a7f37"/>
+<text x="854" y="202" class="sans m" font-size="14.5" text-anchor="start" >kinematics in PyTorch</text>
+</svg>
