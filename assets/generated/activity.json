@@ -2,48 +2,48 @@
  "login": "0xrichardlu",
  "generated": "2026-12-16",
  "window_days": 365,
- "total": 217,
+ "total": 218,
  "private": 0,
- "public": 217,
- "commits": 59,
+ "public": 218,
+ "commits": 60,
  "prs": 50,
  "issues": 68,
  "reviews": 0,
- "active_days": 21,
- "current_streak": 0,
+ "active_days": 22,
+ "current_streak": 1,
  "longest_streak": 12,
  "public_repos": 42,
- "private_repos": 11,
+ "private_repos": 0,
  "languages": [
   {
    "name": "TypeScript",
-   "share": 0.4006,
+   "share": 0.5638,
    "color": "#3178c6"
   },
   {
-   "name": "HTML",
-   "share": 0.3727,
-   "color": "#e34c26"
-  },
-  {
-   "name": "Python",
-   "share": 0.1465,
-   "color": "#3572A5"
-  },
-  {
    "name": "JavaScript",
-   "share": 0.0535,
+   "share": 0.2308,
    "color": "#f1e05a"
   },
   {
    "name": "CSS",
-   "share": 0.0231,
+   "share": 0.0872,
    "color": "#663399"
   },
   {
-   "name": "Shell",
-   "share": 0.0033,
-   "color": "#89e051"
+   "name": "Python",
+   "share": 0.0598,
+   "color": "#3572A5"
+  },
+  {
+   "name": "HTML",
+   "share": 0.058,
+   "color": "#e34c26"
+  },
+  {
+   "name": "Batchfile",
+   "share": 0.0003,
+   "color": "#C1F12E"
   }
  ],
  "days": [
@@ -1505,7 +1505,7 @@
   ],
   [
    "2026-12-16",
-   0
+   1
   ]
  ]
 }
