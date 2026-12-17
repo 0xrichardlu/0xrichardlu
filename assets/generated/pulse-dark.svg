@@ -31,7 +31,6 @@
 <text x="923.0769230769231" y="186" class="mono m" font-size="11" text-anchor="middle" >Oct</text>
 <text x="1030.7692307692307" y="186" class="mono m" font-size="11" text-anchor="middle" >Nov</text>
 <text x="1116.923076923077" y="186" class="mono m" font-size="11" text-anchor="middle" >Dec</text>
-<rect x="40.0" y="233" width="19.1" height="9" rx="2" fill="#161b22"/>
 <rect x="40.0" y="244" width="19.1" height="9" rx="2" fill="#161b22"/>
 <rect x="40.0" y="255" width="19.1" height="9" rx="2" fill="#161b22"/>
 <rect x="40.0" y="266" width="19.1" height="9" rx="2" fill="#161b22"/>
@@ -396,4 +395,5 @@
 <rect x="1138.9" y="211" width="19.1" height="9" rx="2" fill="#161b22"/>
 <rect x="1138.9" y="222" width="19.1" height="9" rx="2" fill="#161b22"/>
 <rect x="1138.9" y="233" width="19.1" height="9" rx="2" fill="#0e4429"/>
+<rect x="1138.9" y="244" width="19.1" height="9" rx="2" fill="#161b22"/>
 </svg>
