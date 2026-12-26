@@ -1,61 +1,57 @@
 {
  "login": "0xrichardlu",
- "generated": "2026-12-25",
+ "generated": "2026-12-26",
  "window_days": 365,
- "total": 1287,
- "private": 1020,
- "public": 267,
- "commits": 103,
+ "total": 1320,
+ "private": 1025,
+ "public": 295,
+ "commits": 130,
  "prs": 52,
  "issues": 68,
  "reviews": 0,
- "active_days": 79,
- "current_streak": 4,
+ "active_days": 81,
+ "current_streak": 6,
  "longest_streak": 12,
- "public_repos": 46,
+ "public_repos": 47,
  "private_repos": 0,
  "languages": [
   {
    "name": "TypeScript",
-   "share": 0.6833,
+   "share": 0.5752,
    "color": "#3178c6"
   },
   {
    "name": "JavaScript",
-   "share": 0.1009,
+   "share": 0.1406,
    "color": "#f1e05a"
   },
   {
-   "name": "PureBasic",
-   "share": 0.0882,
-   "color": "#5a6986"
-  },
-  {
    "name": "Python",
-   "share": 0.0627,
+   "share": 0.105,
    "color": "#3572A5"
   },
   {
    "name": "CSS",
-   "share": 0.0383,
+   "share": 0.0791,
    "color": "#663399"
   },
   {
+   "name": "PureBasic",
+   "share": 0.0742,
+   "color": "#5a6986"
+  },
+  {
    "name": "HTML",
-   "share": 0.0195,
+   "share": 0.0196,
    "color": "#e34c26"
   },
   {
    "name": "Other",
-   "share": 0.0071,
+   "share": 0.0063,
    "color": "#6e7681"
   }
  ],
  "days": [
-  [
-   "2025-12-26",
-   0
-  ],
   [
    "2025-12-27",
    0
@@ -1510,7 +1506,11 @@
   ],
   [
    "2026-12-25",
-   0
+   16
+  ],
+  [
+   "2026-12-26",
+   17
   ]
  ]
 }
