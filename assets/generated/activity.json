@@ -1,11 +1,11 @@
 {
  "login": "0xrichardlu",
- "generated": "2026-12-28",
+ "generated": "2026-12-29",
  "window_days": 365,
- "total": 1413,
+ "total": 1423,
  "private": 1025,
- "public": 388,
- "commits": 223,
+ "public": 398,
+ "commits": 233,
  "prs": 52,
  "issues": 68,
  "reviews": 0,
@@ -17,32 +17,32 @@
  "languages": [
   {
    "name": "TypeScript",
-   "share": 0.5327,
+   "share": 0.5303,
    "color": "#3178c6"
   },
   {
    "name": "JavaScript",
-   "share": 0.153,
+   "share": 0.1523,
    "color": "#f1e05a"
   },
   {
    "name": "Python",
-   "share": 0.1464,
+   "share": 0.1503,
    "color": "#3572A5"
   },
   {
    "name": "CSS",
-   "share": 0.0747,
+   "share": 0.0743,
    "color": "#663399"
   },
   {
    "name": "PureBasic",
-   "share": 0.0687,
+   "share": 0.0684,
    "color": "#5a6986"
   },
   {
    "name": "HTML",
-   "share": 0.0184,
+   "share": 0.0183,
    "color": "#e34c26"
   },
   {
@@ -52,10 +52,6 @@
   }
  ],
  "days": [
-  [
-   "2025-12-29",
-   0
-  ],
   [
    "2025-12-30",
    0
@@ -1510,7 +1506,11 @@
   ],
   [
    "2026-12-28",
-   20
+   30
+  ],
+  [
+   "2026-12-29",
+   0
   ]
  ]
 }
